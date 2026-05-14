@@ -1,0 +1,27 @@
+Emily Watson
+Data Analyst
+emily.watson@email.com | (555) 345-6789
+
+Summary
+Detail-oriented Data Analyst with 4 years of experience in business intelligence and data visualization. Strong SQL and Excel skills.
+
+Skills
+Analysis: SQL, Excel, Tableau, Power BI
+Programming: Python (pandas, numpy), R
+Databases: PostgreSQL, MySQL, Snowflake
+Tools: Jupyter, Google Analytics
+
+Experience
+Data Analyst | RetailCo | 2021 - Present
+- Created dashboards in Tableau for executive reporting
+- Wrote SQL queries for data extraction and analysis
+- Automated reporting using Python and pandas
+- Collaborated with marketing team on campaign analysis
+
+Junior Data Analyst | StartupInc | 2019 - 2021
+- Built Excel models for financial forecasting
+- Created Power BI reports for sales team
+- Assisted with data cleaning and validation
+
+Education
+Bachelor of Business Administration, University of Michigan | 2019

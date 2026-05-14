@@ -1,0 +1,12 @@
+Rank,Filename,Candidate Name,Semantic Score,Semantic %,Skill Score,Skill %,Final Score,Final %,Matched Skills,Matched Skills List,Error
+1,sarah_chen_ml_engineer.txt,Sarah Chen,0.723,72.3,0.8333,83.33,0.7561,75.61,15,"aws, docker, gcp, hadoop, kafka, kubernetes, mongodb, opencv, postgresql, python, pytorch, scikit-learn, spark, sql, tensorflow",
+2,david_kim_ml_engineer.txt,David Kim,0.7759,77.59,0.6111,61.11,0.7264,72.64,11,"aws, docker, gcp, kubernetes, mongodb, postgresql, python, pytorch, scikit-learn, sql, tensorflow",
+3,james_patrick_senior_ml.txt,James Patrick,0.6496,64.96,0.6111,61.11,0.638,63.8,11,"aws, azure, docker, gcp, kafka, kubernetes, python, pytorch, scikit-learn, spark, tensorflow",
+4,michael_rodriguez_backend.txt,Michael Rodriguez,0.6358,63.58,0.3333,33.33,0.5451,54.51,6,"aws, docker, kubernetes, mongodb, postgresql, python",
+5,maria_garcia_devops.txt,Maria Garcia,0.5706,57.06,0.3333,33.33,0.4994,49.94,6,"aws, azure, docker, gcp, kubernetes, python",
+6,rachel_green_software.txt,"Rachel Green
+Software",0.6052,60.52,0.2222,22.22,0.4903,49.03,4,"mongodb, postgresql, python, tensorflow",
+7,alex_thompson_data_science.txt,Alex Thompson,0.5106,51.06,0.2778,27.78,0.4408,44.08,5,"docker, postgresql, python, scikit-learn, sql",
+8,tom_harrison_entry_level.txt,Tom Harrison,0.5534,55.34,0.1667,16.67,0.4374,43.74,3,"aws, mongodb, python",
+9,lisa_anderson_fullstack.txt,Lisa Anderson,0.4733,47.33,0.2222,22.22,0.398,39.8,4,"aws, mongodb, postgresql, python",
+10,emily_watson_data_analyst.txt,Emily Watson,0.496,49.6,0.1667,16.67,0.3972,39.72,3,"postgresql, python, sql",

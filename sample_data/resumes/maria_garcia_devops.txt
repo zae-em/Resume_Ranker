@@ -1,0 +1,35 @@
+Maria Garcia
+DevOps Engineer
+maria.garcia@email.com | (555) 901-2345
+
+Summary
+DevOps Engineer with 6 years of experience in cloud infrastructure and automation.
+
+Skills
+Cloud: AWS, GCP, Azure
+Containers: Docker, Kubernetes, ECS
+CI/CD: Jenkins, GitLab CI, GitHub Actions
+Tools: Terraform, Ansible, Helm
+Languages: Python, Bash, Go
+Monitoring: Prometheus, Grafana, ELK
+
+Experience
+Senior DevOps Engineer | CloudFirst | 2020 - Present
+- Managed Kubernetes clusters for production
+- Built CI/CD pipelines using Jenkins
+- Automated infrastructure with Terraform
+- Set up monitoring with Prometheus and Grafana
+
+DevOps Engineer | InfraTech | 2017 - 2020
+- Deployed applications using Docker
+- Implemented GitLab CI for automated testing
+- Managed AWS resources
+- On-call rotation for production issues
+
+Education
+Bachelor of Science in Computer Engineering, Purdue | 2017
+
+Certifications
+- AWS Certified DevOps Engineer Professional
+- Kubernetes Administrator (CKA)
+- HashiCorp Terraform Associate

@@ -1,0 +1,28 @@
+Rachel Green
+Software Engineer
+rachel.green@email.com | (555) 789-0123
+
+Summary
+Software Engineer with 3 years of experience in web development. Learning machine learning on the side.
+
+Skills
+Programming: JavaScript, Python, HTML, CSS
+Frameworks: React, Express, Django
+Databases: PostgreSQL, MongoDB
+Tools: Git, VS Code, Postman
+Learning: TensorFlow, pandas, numpy
+
+Experience
+Software Engineer | NewTech Startup | 2021 - Present
+- Built React frontend for SaaS product
+- Developed Express APIs for backend
+- Worked with PostgreSQL database
+- Participated in code reviews and agile meetings
+
+Junior Developer | WebAgency | 2020 - 2021
+- Built websites using HTML, CSS, JavaScript
+- Fixed bugs and maintained existing code
+- Learned React on the job
+
+Education
+Bachelor of Science in Computer Science, Boston University | 2020

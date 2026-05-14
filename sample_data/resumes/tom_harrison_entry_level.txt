@@ -1,0 +1,37 @@
+Tom Harrison
+Recent Graduate
+tom.harrison@email.com | (555) 012-3456
+
+Summary
+Recent Computer Science graduate with internship experience. Eager to learn and contribute.
+
+Skills
+Programming: Python, Java, JavaScript
+Web: HTML, CSS, React
+Tools: Git, VS Code, Linux
+Databases: MySQL, MongoDB
+Coursework: Data Structures, Algorithms, Databases
+
+Education
+Bachelor of Science in Computer Science, Virginia Tech | 2023
+GPA: 3.7
+
+Experience
+Software Engineering Intern | TechStartup | Summer 2022
+- Developed features for web application using React
+- Wrote unit tests using Jest
+- Participated in agile standups and sprint planning
+- Learned about CI/CD processes
+
+Teaching Assistant | Virginia Tech | 2021 - 2022
+- Assisted with Data Structures course
+- Held office hours for students
+- Graded assignments and exams
+
+Projects
+- Built personal website using React
+- Created web scraper with Python
+- Developed simple game with JavaScript
+
+Certifications
+- AWS Cloud Practitioner

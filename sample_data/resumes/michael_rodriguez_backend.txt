@@ -1,0 +1,34 @@
+Michael Rodriguez
+Senior Backend Developer
+mike.rodriguez@email.com | (555) 234-5678
+
+Summary
+Senior Backend Developer with 8 years of experience building scalable APIs and microservices. Passionate about clean code and system design.
+
+Skills
+Programming: Java, Python, Go, JavaScript, TypeScript
+Frameworks: Spring Boot, Django, Express.js, React
+Databases: PostgreSQL, MySQL, Redis, MongoDB
+Cloud: AWS, Docker, Kubernetes
+Tools: Git, Jenkins, Ansible, Terraform
+Architecture: Microservices, RESTful APIs, GraphQL
+
+Experience
+Senior Backend Developer | CloudScale | 2019 - Present
+- Architected microservices handling 1M+ requests per day
+- Built RESTful APIs using Spring Boot and Java
+- Implemented caching layer using Redis
+- Deployed services with Kubernetes and Docker
+- Led team of 5 developers
+
+Software Engineer | Enterprise Solutions | 2016 - 2019
+- Developed enterprise applications using Java and Spring
+- Built internal tools for operations team
+- Participated in agile/scrum development process
+
+Education
+Bachelor of Science in Computer Science, UT Austin | 2016
+
+Certifications
+- AWS Certified Solutions Architect
+- Oracle Java Professional

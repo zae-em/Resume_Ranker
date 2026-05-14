@@ -1,0 +1,47 @@
+James Patrick
+Senior Machine Learning Engineer
+james.patrick@email.com | (555) 678-9012
+
+Summary
+Senior ML Engineer with 7 years of experience in deep learning and NLP. PhD in Machine Learning with published research.
+
+Skills
+Programming: Python, C++, Java, R
+ML/DL: TensorFlow, PyTorch, Keras, scikit-learn, spaCy, Hugging Face
+NLP: BERT, GPT, transformers, text classification
+Cloud: AWS, GCP, Azure
+MLOps: Docker, Kubernetes, MLflow, Kubeflow
+Big Data: Spark, Kafka, Dask
+Research: PyTorch, experiment tracking, A/B testing
+
+Experience
+Senior ML Engineer | AI Research Lab | 2020 - Present
+- Developed transformer models for document understanding
+- Deployed models using Kubernetes and MLflow
+- Led research initiatives on efficient transformers
+- Published paper on model compression at NeurIPS
+- Mentored team of PhD students
+
+Machine Learning Scientist | TechResearch | 2017 - 2020
+- Conducted research on reinforcement learning
+- Built NLP models for question answering
+- Collaborated with engineering team on productization
+
+Graduate Research Assistant | MIT | 2014 - 2017
+- Researched deep learning for computer vision
+- Published 3 papers at top conferences
+- Developed course materials for ML classes
+
+Education
+PhD in Computer Science, MIT | 2017
+Master of Science in Computer Science, Stanford | 2014
+Bachelor of Science in Computer Science, Carnegie Mellon | 2012
+
+Publications
+- "Efficient Transformers for Long Documents", NeurIPS 2021
+- "Visual Question Answering with Attention", CVPR 2019
+- "Deep Learning for Medical Imaging", MICCAI 2018
+
+Certifications
+- AWS Certified Machine Learning Specialty
+- Google Professional ML Engineer

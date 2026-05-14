@@ -1,0 +1,41 @@
+Sarah Chen
+Senior Machine Learning Engineer
+sarah.chen@email.com | (555) 123-4567 | LinkedIn: sarah-chen-ml
+
+Summary
+Experienced Machine Learning Engineer with 6 years of experience in developing and deploying production ML systems. Strong expertise in deep learning, NLP, and computer vision.
+
+Skills
+Programming: Python, Java, C++, SQL, JavaScript
+ML/DL: TensorFlow, PyTorch, Keras, scikit-learn, OpenCV, NLTK, spaCy
+Cloud: AWS (SageMaker, EC2, S3), GCP (Vertex AI)
+Tools: Docker, Kubernetes, Git, Jenkins, MLflow, Airflow
+Databases: PostgreSQL, MongoDB, Redis, Elasticsearch
+Big Data: Apache Spark, Kafka, Hadoop
+
+Experience
+Senior ML Engineer | TechCorp Inc. | 2021 - Present
+- Led development of recommendation system serving 10M+ users
+- Deployed PyTorch models using Kubernetes and Docker
+- Built NLP pipeline for sentiment analysis using spaCy and TensorFlow
+- Optimized model inference reducing latency by 60%
+- Mentored team of 3 junior engineers
+
+Machine Learning Engineer | DataDriven Solutions | 2018 - 2021
+- Developed computer vision models for defect detection
+- Implemented ML pipelines using Apache Spark and Kafka
+- Built REST APIs using FastAPI for model serving
+- Collaborated with data engineering team on data infrastructure
+
+Data Analyst | StartupXYZ | 2017 - 2018
+- Analyzed customer data using Python and pandas
+- Created dashboards using Tableau
+- Built predictive models for churn prediction
+
+Education
+Master of Science in Computer Science, Stanford University | 2017
+Bachelor of Science in Mathematics, UC Berkeley | 2015
+
+Certifications
+- AWS Certified Machine Learning Specialist
+- TensorFlow Developer Certificate

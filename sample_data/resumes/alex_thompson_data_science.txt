@@ -1,0 +1,31 @@
+Alex Thompson
+Data Scientist
+alex.thompson@email.com | (555) 890-1234
+
+Summary
+Data Scientist with 5 years of experience in analytics and modeling. Strong statistics background.
+
+Skills
+Programming: Python, R, SQL
+ML: scikit-learn, XGBoost, LightGBM
+Statistics: regression, hypothesis testing, A/B testing
+Visualization: Matplotlib, Seaborn, Plotly
+Tools: Jupyter, Git, Docker
+Databases: PostgreSQL, Redshift, Snowflake
+
+Experience
+Data Scientist | Analytics Pro | 2020 - Present
+- Built customer churn prediction models
+- Designed and analyzed A/B tests
+- Created reports using Python and SQL
+- Presented findings to stakeholders
+
+Senior Data Analyst | DataCorp | 2018 - 2020
+- Analyzed business metrics and trends
+- Built dashboards using Plotly
+- Wrote complex SQL queries
+- Automated reporting processes
+
+Education
+Master of Science in Statistics, University of Chicago | 2018
+Bachelor of Science in Mathematics, Northwestern | 2016

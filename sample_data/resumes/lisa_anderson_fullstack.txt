@@ -1,0 +1,28 @@
+Lisa Anderson
+Full Stack Developer
+lisa.anderson@email.com | (555) 567-8901
+
+Summary
+Full Stack Developer with 5 years of experience building web applications. Proficient in React and Node.js.
+
+Skills
+Frontend: React, Angular, Vue.js, TypeScript, JavaScript
+Backend: Node.js, Express, Python, Django
+Databases: PostgreSQL, MongoDB, Redis
+Cloud: AWS, Heroku
+Tools: Git, Webpack, Jest
+
+Experience
+Full Stack Developer | WebTech Solutions | 2020 - Present
+- Built React frontend for e-commerce platform
+- Developed Node.js REST APIs
+- Implemented authentication using JWT
+- Deployed applications to AWS
+
+Junior Developer | CodeAgency | 2018 - 2020
+- Built responsive web pages using React
+- Collaborated with designers on UI/UX
+- Fixed bugs and added features
+
+Education
+Bachelor of Science in Computer Science, Georgia Tech | 2018

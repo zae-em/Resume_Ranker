@@ -1,0 +1,30 @@
+David Kim
+Machine Learning Engineer
+david.kim@email.com | (555) 456-7890
+
+Summary
+Machine Learning Engineer with 4 years of experience in production ML systems. Focus on MLOps and model deployment.
+
+Skills
+Programming: Python, SQL, Bash
+ML: TensorFlow, PyTorch, scikit-learn, XGBoost
+MLOps: MLflow, Airflow, Docker, Kubernetes
+Cloud: AWS, GCP
+Databases: PostgreSQL, MongoDB
+Tools: Git, CI/CD, Jenkins
+
+Experience
+Machine Learning Engineer | MLStartup | 2021 - Present
+- Deployed ML models using FastAPI and Docker
+- Built training pipelines with Airflow
+- Set up model monitoring with MLflow
+- Optimized model performance for production
+
+Data Scientist | Analytics Corp | 2019 - 2021
+- Built predictive models using scikit-learn
+- Analyzed customer data using SQL and Python
+- Created reports for stakeholders
+
+Education
+Master of Science in Data Science, Columbia University | 2019
+Bachelor of Science in Statistics, UCLA | 2017
